@@ -4,9 +4,6 @@
   <a href="mailto:faruq.xtkj1.simdig@gmail.com">
     <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=000000&labelColor=FF9500" alt="Email" />
   </a>
-  <a href="https://www.linkedin.com/in/dhiyaulfaruq/">
-    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=000000&labelColor=FF9500" alt="LinkedIn" />
-  </a>
   <a href="https://github.com/pentahead">
     <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=000000&labelColor=FF9500" alt="GitHub" />
   </a>
@@ -30,7 +27,7 @@ With experience across frontend and backend development, I enjoy solving real-wo
 - 🚀 Always learning, experimenting, and improving
 - 🤝 Open to collaboration and interesting projects
 
-Feel free to explore my repositories or connect with me on [LinkedIn](https://www.linkedin.com/in/dhiyaulfaruq/).
+Feel free to explore my repositories or connect with me on github.
 
 ---
 
